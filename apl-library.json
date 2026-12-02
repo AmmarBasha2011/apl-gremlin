@@ -1,0 +1,20 @@
+{
+  "name": "gremlin",
+  "package": "gremlinpython",
+  "version": "1.0.0",
+  "title": "مكتبة gremlin — رسوم بيانية Gremlin للغة APL",
+  "description": "رسوم بيانية Gremlin. كلمات عربية للغة APL تلف حزمة gremlin_python.",
+  "entry": "gremlin_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "gremlinpython"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "gremlin"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-gremlin"
+}
