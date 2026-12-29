@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة gremlin للغة APL
 
 رسوم بيانية Gremlin. كلمات عربية للغة APL تلف حزمة Python الحقيقية `gremlin_python`.
